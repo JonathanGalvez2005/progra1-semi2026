@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37530.7
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calxuladora de sueldo", "Calxuladora de sueldo\Calxuladora de sueldo.csproj", "{0CC1841C-B1F7-45C7-9D00-8D9858115DEB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0CC1841C-B1F7-45C7-9D00-8D9858115DEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0CC1841C-B1F7-45C7-9D00-8D9858115DEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0CC1841C-B1F7-45C7-9D00-8D9858115DEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0CC1841C-B1F7-45C7-9D00-8D9858115DEB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3ADA51F-52E4-4FBD-BADE-3C5CDA3D9583}
+	EndGlobalSection
+EndGlobal
