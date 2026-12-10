@@ -1,0 +1,10 @@
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\bin\Debug\Conversor universal.exe.config
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\bin\Debug\Conversor universal.exe
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\bin\Debug\Conversor universal.pdb
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\obj\Debug\Conversor universal.csproj.AssemblyReference.cache
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\obj\Debug\Conversor_universal.Form1.resources
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\obj\Debug\Conversor_universal.Properties.Resources.resources
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\obj\Debug\Conversor universal.csproj.GenerateResource.cache
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\obj\Debug\Conversor universal.csproj.CoreCompileInputs.cache
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\obj\Debug\Conversor universal.exe
+C:\Users\jonat\source\repos\Conversor universal\Conversor universal\obj\Debug\Conversor universal.pdb
